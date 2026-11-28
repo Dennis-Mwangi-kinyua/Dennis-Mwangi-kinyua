@@ -1,148 +1,80 @@
 <div align="center">
 
-# Dennis Mwangi
+<img src="./assets/profile-banner.svg" width="100%" alt="Dennis Mwangi — Founder and Software Engineer, AfriSilicon Technology Limited">
 
-### Full-Stack Software Engineer · Founder · Product Builder
+### Full-stack engineering · SaaS architecture · Product development
 
-Founder & Lead Developer at **AfriSilicon Technology Limited**  
-Nairobi, Kenya
-
-[Website](https://afrisilicon.co.ke) · [LinkedIn](https://www.linkedin.com/in/afrisilicon-technology-65ba98374/) · [Email](mailto:info.dennismwangi@gmail.com) · [GitHub](https://github.com/Dennis-Mwangi-kinyua)
+[AfriSilicon](https://afrisilicon.co.ke) · [LinkedIn](https://www.linkedin.com/in/afrisilicon-technology-65ba98374/) · [Email](mailto:info.dennismwangi@gmail.com)
 
 </div>
-
----
 
 ## About
 
-I build software products that solve real operational problems.
+I'm a software engineer and technology entrepreneur based in Nairobi, Kenya. As Founder and Lead Developer at **AfriSilicon Technology Limited**, I build business software from product requirements and system design through implementation, deployment and ongoing improvement.
 
-My work spans product thinking, system architecture, full-stack engineering, database design, API integration and production deployment. Through **AfriSilicon Technology Limited**, I focus on developing dependable digital systems for property management, real estate, professional services and business automation.
+My focus is secure, maintainable software that simplifies real operational workflows.
 
-I am particularly interested in building secure, scalable and maintainable software for growing businesses.
+## Products & selected work
 
----
+| Product | What it does | Explore |
+| :--- | :--- | :--- |
+| **EstateDesk** | Property management SaaS for units, tenants, billing, occupancy and reporting. | [Live platform ↗](https://estatedesk.co.ke) |
+| **The Super Agent** | Real estate technology platform for property marketing, enquiries and lead management. | [Live platform ↗](https://www.thesuperagent.co.ke) |
+| **E.P. & Co. Advocates** | Professional legal-services website focused on responsive design, accessibility and search visibility. | [Live website ↗](https://www.epadvocates.co.ke) |
+| **AfriSilicon Technology** | Software development, digital products and business automation. | [Company website ↗](https://afrisilicon.co.ke) |
 
-## Selected Work
+[Project case studies](./docs/case-studies.md) · [Engineering notes](./docs/engineering.md)
 
-### EstateDesk
-**Property management SaaS**
+<!-- Add approved, genuine project screenshots here when available. Use anonymized captures for authenticated dashboards and repository-hosted image files. Do not use stock images or fabricated interfaces. -->
 
-A centralized platform for managing property operations across tenants, units, billing and day-to-day administration.
+## Engineering specializations
 
-**Highlights**
-- Property, unit and tenant management
-- Lease and occupancy workflows
-- Rent tracking and water billing
-- Operational reporting and role-based access
-- Multi-tenant SaaS architecture
+| Area | Focus |
+| :--- | :--- |
+| Full-stack development | Responsive interfaces, backend services and end-to-end delivery |
+| SaaS architecture | Multi-tenant systems, modular design and organization-level access |
+| Data engineering | Relational modelling, migrations, transactions and integrity |
+| Integrations & security | REST APIs, webhooks, payment workflows, authentication and authorization |
+| Infrastructure & delivery | Cloud deployment, Git workflows, DNS, monitoring and troubleshooting |
 
-**Stack**  
-`Next.js` `React` `TypeScript` `Node.js` `Prisma` `PostgreSQL`
+## Technology ecosystem
 
-[Visit EstateDesk](https://estatedesk.co.ke)
+**Application development**
 
-### The Super Agent
-**Real estate platform and lead management system**
+![TypeScript](https://img.shields.io/badge/TypeScript-172033?style=flat-square&logo=typescript&logoColor=8bb8ff)
+![JavaScript](https://img.shields.io/badge/JavaScript-172033?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Next.js](https://img.shields.io/badge/Next.js-172033?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-172033?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-172033?style=flat-square&logo=nodedotjs&logoColor=86efac)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-172033?style=flat-square&logo=tailwindcss&logoColor=67e8f9)
 
-A digital platform that supports property marketing, listing management, enquiry handling and administrative workflows.
+**Data & infrastructure**
 
-**Highlights**
-- Listing management and search
-- Lead capture and follow-up workflows
-- Property media handling
-- Administrative dashboards
-- SEO-friendly property pages
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172033?style=flat-square&logo=postgresql&logoColor=93c5fd)
+![Prisma](https://img.shields.io/badge/Prisma-172033?style=flat-square&logo=prisma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-172033?style=flat-square&logo=mysql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-172033?style=flat-square&logo=neon&logoColor=86efac)
+![Vercel](https://img.shields.io/badge/Vercel-172033?style=flat-square&logo=vercel&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-172033?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-172033?style=flat-square&logo=git&logoColor=fb923c)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-172033?style=flat-square&logo=githubactions&logoColor=93c5fd)
 
-**Stack**  
-`Next.js` `React` `TypeScript` `Node.js` `Prisma` `PostgreSQL`
+## Research & innovation
 
-[Visit The Super Agent](https://www.thesuperagent.co.ke)
+Currently exploring cross-platform engineering, AI-assisted business automation, distributed systems, secure payment integrations and reliable cloud infrastructure.
 
-### E.P. & Co. Advocates
-**Professional legal services website**
+## Development activity
 
-A professional web presence designed to communicate services clearly, improve accessibility and support client engagement.
+[Repositories](https://github.com/Dennis-Mwangi-kinyua?tab=repositories) · [GitHub contribution history](https://github.com/Dennis-Mwangi-kinyua)
 
-**Focus**
-- Responsive interface development
-- Information architecture
-- Search visibility and performance
-- Ongoing maintenance and improvements
-
-[Visit Website](https://www.epadvocates.co.ke)
-
-### AfriSilicon Technology Limited
-**Software development and business automation**
-
-AfriSilicon develops practical software products and custom digital solutions for organizations looking to improve efficiency, visibility and service delivery.
-
-[Visit AfriSilicon](https://afrisilicon.co.ke)
-
----
-
-## Expertise
-
-- Full-stack application development
-- SaaS product architecture
-- Backend systems and API design
-- Relational database modelling
-- Authentication and authorization
-- Business process automation
-- Production deployment and maintenance
-- Technical planning and product delivery
-
----
-
-## Technology
-
-**Core stack**  
-`TypeScript` `JavaScript` `Next.js` `React` `Node.js` `PostgreSQL` `Prisma` `Tailwind CSS`
-
-**Infrastructure & workflow**  
-`Git` `GitHub` `GitHub Actions` `Vercel` `Linux` `Ubuntu` `VS Code`
-
----
-
-## Current Focus
-
-- Scalable SaaS and platform engineering
-- Property technology and business systems
-- Secure financial and payment workflows
-- AI-assisted automation
-- Cross-platform product development
-- Cloud infrastructure and reliability
-
----
-
-## Professional Background
-
-### Founder & Lead Developer
-**AfriSilicon Technology Limited**  
-**2024 – Present**
-
-Leading product development, system design and implementation across software projects focused on real business operations.
-
-### Court Clerk
-**E.P. & Co. Advocates**  
-**2021 – 2024**
-
-Worked in a professional legal environment supporting structured workflows, documentation and client-facing operations. This experience continues to influence how I think about software for regulated and process-driven organizations.
-
----
+GitHub's native contribution history provides a record of accessible development activity; commercial engineering also takes place in private repositories.
 
 ## Connect
 
-If you are building a software product, modernizing an operational workflow or looking for a technical partner, I am open to relevant conversations.
+Open to software engineering opportunities, product partnerships and technical collaboration.
 
-**Email:** [info.dennismwangi@gmail.com](mailto:info.dennismwangi@gmail.com)  
-**LinkedIn:** [afrisilicon-technology-65ba98374](https://www.linkedin.com/in/afrisilicon-technology-65ba98374/)  
-**Company:** [afrisilicon.co.ke](https://afrisilicon.co.ke)
+[Email](mailto:info.dennismwangi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/afrisilicon-technology-65ba98374/) · [Company website](https://afrisilicon.co.ke)
 
 ---
 
-<div align="center">
-
-**Building dependable software for real-world business problems.**
-
-</div>
+<sub>AfriSilicon Technology Limited · Nairobi, Kenya</sub>

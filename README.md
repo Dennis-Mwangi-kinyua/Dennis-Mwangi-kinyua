@@ -1,21 +1,10 @@
-
 <div align="center">
 
-# Dennis Mwangi
+<img src="./assets/profile-banner.svg" alt="Dennis Mwangi — Software Engineer, Founder and Product Builder" width="100%">
 
-### Full-Stack Software Engineer | Technology Founder | SaaS Product Builder
+### Building dependable software for real-world businesses.
 
-**Founder & Lead Developer — AfriSilicon Technology Limited**
-
-📍 Nairobi, Kenya
-
-Building scalable software, digital products and intelligent business systems.
-
-[![Website](https://img.shields.io/badge/AfriSilicon-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://afrisilicon.co.ke)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/afrisilicon-technology-65ba98374/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info.dennismwangi@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Dennis-Mwangi-kinyua&color=2563eb&style=flat-square&label=Profile+Views)
+[Company](https://afrisilicon.co.ke) · [LinkedIn](https://www.linkedin.com/in/afrisilicon-technology-65ba98374/) · [Email](mailto:info.dennismwangi@gmail.com)
 
 </div>
 
@@ -138,6 +127,16 @@ A technology company focused on developing practical software products and digit
 </td>
 </tr>
 </table>
+
+---
+
+## Architecture & engineering
+
+<img src="./assets/saas-architecture.svg" alt="Illustrative multi-tenant SaaS reference architecture" width="100%">
+
+My architectural priorities are tenant isolation, server-side authorization, reliable financial workflows, relational data integrity and maintainable services. The diagram illustrates a reference pattern, not a disclosure of private production infrastructure.
+
+[Read the project case studies](./docs/case-studies.md) · [Engineering notes and roadmap](./docs/engineering.md)
 
 ---
 
@@ -270,29 +269,16 @@ I complement academic learning with practical software engineering, product deve
 
 ---
 
-## GitHub Analytics
+## Development activity
 
-<div align="center">
+[Explore my GitHub repositories](https://github.com/Dennis-Mwangi-kinyua?tab=repositories) · [Contribution history](https://github.com/Dennis-Mwangi-kinyua)
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Dennis-Mwangi-kinyua&show_icons=true&include_all_commits=true&rank_icon=github&theme=transparent" alt="GitHub Statistics" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Dennis-Mwangi-kinyua&amp;theme=github-dark&amp;hide_border=true">
+  <img alt="Public GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Dennis-Mwangi-kinyua&amp;theme=github-light&amp;hide_border=true" width="100%">
+</picture>
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Dennis-Mwangi-kinyua&layout=compact&langs_count=8&theme=transparent" alt="Most Used Languages" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Dennis-Mwangi-kinyua&theme=transparent&hide_border=true)](https://github.com/Dennis-Mwangi-kinyua)
-
-</div>
-
-### Contribution Activity
-
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Dennis-Mwangi-kinyua&theme=github-compact&hide_border=true)](https://github.com/Dennis-Mwangi-kinyua)
-
-<sub>
-GitHub analytics reflect accessible repository activity and may not include private commercial development. Language statistics do not represent overall programming proficiency.
-</sub>
+<sub>Public activity does not represent all commercial engineering work. The activity graph depends on an external service.</sub>
 
 ---
 
